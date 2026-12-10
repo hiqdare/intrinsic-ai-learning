@@ -5,9 +5,10 @@ frontend/node_modules/
 # Logs
 npm-debug.log*
 
-# Environment variables
-backend/.env
-frontend/.env
+# Environment variables (never commit; templates stay as .env.example)
+.env
+.env.*
+!.env.example
 
 # Build outputs
 backend/dist/
